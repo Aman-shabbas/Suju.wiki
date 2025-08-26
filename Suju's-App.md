@@ -1,3 +1,6 @@
+[Home](#home) | [Users' Guide](#projects) | [Developers Guide](#contact)
+
+
 # Welcome to the Suju's wiki!
 
 ### Goal
