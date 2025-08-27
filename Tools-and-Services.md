@@ -19,6 +19,14 @@ Each tool is described with:
    - Manages frontend assets and bundling.  
    - Runs a dev server for rapid UI development.  
    - 👉 Setup & usage: [Vite Setup](../blob/main/docs/vite.md)  
+### [Docker](https://www.docker.com/)
+- **What it is:** A containerization platform that packages applications and their dependencies into lightweight, portable containers.  
+- **Why we use it:** Ensures consistent environments, simplifies setup, and makes deployment and scaling easier.  
+- **How it’s used here:**  
+   - Runs the FastAPI backend and React frontend in isolated containers.  
+   - Uses `docker-compose` to orchestrate and run multiple services together.
+   - - 👉 Setup & usage: [docker](../blob/main/docs/docker.md)  
+
 
 ---
 
