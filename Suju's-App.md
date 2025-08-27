@@ -1,6 +1,6 @@
 # Welcome to **Suju's Wiki** 🚀  
 
-[🏠 Home](Home) | [📖 Users' Guide](Users-Guide) | [🛠 Developers' Guide](Developers'-Guide) | [📚 Tools & Services](Tools-and-Services) | [📓 Project Roadmap](Project-Roadmap)  
+[🏠 Home](Suju's-App) | [📖 Users' Guide](Users-Guide) | [🛠 Developers' Guide](Developers'-Guide) | [📚 Tools & Services](Tools-and-Services) | [📓 Project Roadmap](Project-Roadmap)  
 
 ---
 
