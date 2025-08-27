@@ -18,7 +18,7 @@ Each tool is described with:
 - **How it’s used here:**  
    - Manages frontend assets and bundling.  
    - Runs a dev server for rapid UI development.  
-   - 👉 Setup & usage: [Vite Setup](Vite-Setup)  
+   - 👉 Setup & usage: [Vite Setup](../blob/main/docs/vite.md)  
 
 ---
 
