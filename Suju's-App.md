@@ -1,14 +1,55 @@
-[Home](#home) | [Users' Guide](#projects) | [Developers Guide](#contact)
+# Welcome to **Suju's Wiki** 🚀  
 
+[🏠 Home](Home) | [📖 Users' Guide](Users-Guide) | [🛠 Developers' Guide](Developers-Guide) | [📚 Tools & Services](Tools-and-Services) | [📓 Project Roadmap](Project-Roadmap)  
 
-# Welcome to the Suju's wiki!
+---
 
-### Goal
-This project is created with an aim to learn various tools and services used in real world projects. The projects current aim is to build an natural language chat bot with custom made LLM. After that it will incrementally grow to include other techniques and tools in the industry. Apart from building the App the main focus will always will be on learning the tools and their usages.
+## 📌 Project Goal  
 
-   As a part of the project, the tools and services used in the project will be documented, about the tool and the how it is used in this project as well.
+The purpose of this project is to **learn and apply real-world tools and services** commonly used in software development.  
 
-This project uses [Vite](https://vitejs.dev/) as the build tool.  
+The **first milestone** is to build a **natural language chatbot powered by a custom-built LLM (Large Language Model)**.  
 
-👉 Detailed documentation can be found here:  
-- [Vite Setup & Usage (docs/vite.md)](../blob/main/docs/vite.md)
+Once the base chatbot is complete, the project will **incrementally expand** to cover:  
+- Integration of industry tools & best practices  
+- Experimentation with different ML/DL techniques  
+- Documentation of all learnings and decisions  
+- Hands-on exposure to modern build tools, deployment, and scaling  
+
+---
+
+## 📚 Documentation Structure  
+
+This wiki is organized into multiple sections:  
+
+1. **[Users' Guide](Users-Guide)**  
+2. **[Developers' Guide](Developers-Guide)**  
+3. **[Tools & Services](Tools-and-Services)**  
+4. **[Project Roadmap](Project-Roadmap)**  
+
+---
+
+## 🔧 Current Tools in Use  
+
+- **[Vite](https://vitejs.dev/)** → used as the build tool  
+   👉 Detailed usage: [Vite Setup & Usage](Vite-Setup)  
+
+*(More tools will be documented as they are added.)*  
+
+---
+
+## 🚀 Next Steps  
+
+- [ ] Expand chatbot features  
+- [ ] Document training pipeline for LLM  
+- [ ] Add deployment & monitoring documentation  
+- [ ] Create sample datasets and benchmarks  
+- [ ] Build a CI/CD pipeline  
+
+---
+
+### 🔗 Quick Links  
+- [Vite Setup & Usage](Vite-Setup)  
+- [Users' Guide](Users-Guide)  
+- [Developers' Guide](Developers-Guide)  
+- [Project Roadmap](Project-Roadmap)  
