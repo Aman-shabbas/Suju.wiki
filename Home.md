@@ -29,15 +29,6 @@ This wiki is organized into multiple sections:
 
 ---
 
-## 🔧 Current Tools in Use  
-
-- **[Vite](https://vitejs.dev/)** → used as the build tool  
-   👉 Detailed usage: [Vite Setup & Usage](Vite-Setup)  
-
-*(More tools will be documented as they are added.)*  
-
----
-
 ## 🚀 Next Steps  
 
 - [ ] Expand chatbot features  
