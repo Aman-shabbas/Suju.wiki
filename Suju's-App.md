@@ -51,5 +51,5 @@ This wiki is organized into multiple sections:
 ### 🔗 Quick Links  
 - [Vite Setup & Usage](Vite-Setup)  
 - [Users' Guide](Users-Guide)  
-- [Developers' Guide](Developers-Guide)  
+- [Developers' Guide](Developers'-Guide)  
 - [Project Roadmap](Project-Roadmap)  
