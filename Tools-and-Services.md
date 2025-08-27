@@ -19,6 +19,7 @@ Each tool is described with:
    - Manages frontend assets and bundling.  
    - Runs a dev server for rapid UI development.  
    - 👉 Setup & usage: [Vite Setup](../blob/main/docs/vite.md)  
+
 ### [Docker](https://www.docker.com/)
 - **What it is:** A containerization platform that packages applications and their dependencies into lightweight, portable containers.  
 - **Why we use it:** Ensures consistent environments, simplifies setup, and makes deployment and scaling easier.  
@@ -27,6 +28,16 @@ Each tool is described with:
    - Uses `docker-compose` to orchestrate and run multiple services together.
    - - 👉 Setup & usage: [docker](../blob/main/docs/docker.md)  
 
+### Pytest  
+
+- **What it is:**A testing framework for Python that makes it easy to write simple unit tests as well as complex functional and integration tests.  
+- **Why we use it:**  
+   - Provides a clean and readable syntax (`assert` statements instead of boilerplate).  
+   - Automatically discovers test files and test functions.  
+   - Supports fixtures for managing test setup/teardown.  
+   - Easily extended with plugins and markers (e.g., for slow or integration tests).  
+- **How it’s used here:**  
+   - All details of how the `pytest` is used here is [documented here](../blob/main/docs/pytest.md)
 
 ---
 
