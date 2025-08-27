@@ -28,7 +28,7 @@ Each tool is described with:
    - Uses `docker-compose` to orchestrate and run multiple services together.
    - - 👉 Setup & usage: [docker](../blob/main/docs/docker.md)  
 
-### Pytest  
+### [Pytest](https://docs.pytest.org/en/stable/)
 
 - **What it is:**A testing framework for Python that makes it easy to write simple unit tests as well as complex functional and integration tests.  
 - **Why we use it:**  
