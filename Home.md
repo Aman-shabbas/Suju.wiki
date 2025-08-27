@@ -49,7 +49,7 @@ This wiki is organized into multiple sections:
 ---
 
 ### 🔗 Quick Links  
-- [Vite Setup & Usage](../docs/vite.md)  
+- [Vite Setup & Usage](../blob/main/docs/vite.md)  
 - [Users' Guide](Users-Guide)  
 - [Developers' Guide](Developers'-Guide)  
 - [Project Roadmap](Project-Roadmap)  
