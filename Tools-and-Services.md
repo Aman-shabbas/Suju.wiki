@@ -30,7 +30,7 @@ Each tool is described with:
 
 ### [Pytest](https://docs.pytest.org/en/stable/)
 
-- **What it is:**A testing framework for Python that makes it easy to write simple unit tests as well as complex functional and integration tests.  
+- **What it is:** A testing framework for Python that makes it easy to write simple unit tests as well as complex functional and integration tests.  
 - **Why we use it:**  
    - Provides a clean and readable syntax (`assert` statements instead of boilerplate).  
    - Automatically discovers test files and test functions.  
