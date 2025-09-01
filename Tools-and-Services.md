@@ -39,6 +39,26 @@ Each tool is described with:
 - **How it’s used here:**  
    - All details of how the `pytest` is used here is [documented here](pytest)
 
+### Jest  
+
+**What it is:**  
+A JavaScript testing framework maintained by Meta, widely used for testing React applications as well as general JavaScript/TypeScript code. It provides a fast, reliable, and zero-configuration testing experience.  
+
+**Why we use it:**  
+- Works seamlessly with React, JSX, and modern JavaScript.  
+- Provides built-in mocking, assertions, and snapshot testing.  
+- Includes a browser-like environment (`jsdom`) for testing UI components.  
+- Fast test runner with watch mode for real-time feedback.  
+- Strong ecosystem and community support.  
+
+**How it’s used here:**  
+- Configured with Babel to allow testing of JSX and modern ES syntax.  
+- `jest.config.js` defines the test environment (`jsdom`) and transformation rules.  
+- Tests are written in files ending with `.test.js` or `.test.jsx`.  
+- Used together with **React Testing Library** for rendering and querying UI components.  
+- Run via the `npm test` script.  
+- All details of how it used here is [documented here](jest)
+
 ---
 
 ## 🤖 Machine Learning Frameworks  
