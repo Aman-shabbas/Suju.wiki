@@ -39,7 +39,7 @@ Each tool is described with:
 - **How it’s used here:**  
    - All details of how the `pytest` is used here is [documented here](pytest)
 
-### Jest  
+### [Jest](https://jestjs.io/)  
 
 **What it is:**  
 A JavaScript testing framework maintained by Meta, widely used for testing React applications as well as general JavaScript/TypeScript code. It provides a fast, reliable, and zero-configuration testing experience.  
